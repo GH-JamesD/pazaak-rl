@@ -1,0 +1,70 @@
+_wandb:
+    value:
+        cli_version: 0.22.2
+        e:
+            th8ynrdqcjybw8rnobohsqg2cr1e0ifx:
+                args:
+                    - --pretrained
+                    - ./models/pazaak_heuristic_300000.zip
+                    - --opponent
+                    - heuristic
+                    - --opponent-model
+                    - ./models/pazaak_heuristic_300000.zip
+                    - --timesteps
+                    - "500000"
+                    - --lr
+                    - "5e-5"
+                    - --device
+                    - cpu
+                codePath: main.py
+                codePathLocal: main.py
+                cpu_count: 8
+                cpu_count_logical: 8
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "1081101176832"
+                        used: "91444793344"
+                email: jdeloye@berkeley.edu
+                executable: /home/jdeloye/pazaak-rl/.venv/bin/python3
+                gpu: NVIDIA GeForce RTX 3070
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      memoryTotal: "8589934592"
+                      name: NVIDIA GeForce RTX 3070
+                      uuid: GPU-32120962-9669-a805-8dc8-0d42699feaac
+                host: James-Desktop
+                memory:
+                    total: "8281882624"
+                os: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35
+                program: /home/jdeloye/pazaak-rl/main.py
+                python: CPython 3.10.12
+                root: /home/jdeloye/pazaak-rl
+                startedAt: "2025-10-26T03:42:38.252460Z"
+                writerId: th8ynrdqcjybw8rnobohsqg2cr1e0ifx
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 2
+                - 16
+                - 35
+            "4": 3.10.12
+            "5": 0.22.2
+            "12": 0.22.2
+            "13": linux-x86_64
+algorithm:
+    value: MaskablePPO
+learning_rate:
+    value: 5e-05
+opponent_type:
+    value: heuristic
+pretrained:
+    value: true
+total_timesteps:
+    value: 500000

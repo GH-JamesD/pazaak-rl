@@ -1,0 +1,14 @@
+{"time":"2025-10-25T15:50:43.834873596-07:00","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T15:50:44.127124209-07:00","level":"INFO","msg":"stream: created new stream","id":"cqx16ujk"}
+{"time":"2025-10-25T15:50:44.127296909-07:00","level":"INFO","msg":"handler: started","stream_id":"cqx16ujk"}
+{"time":"2025-10-25T15:50:44.127323909-07:00","level":"INFO","msg":"stream: started","id":"cqx16ujk"}
+{"time":"2025-10-25T15:50:44.128064909-07:00","level":"INFO","msg":"writer: started","stream_id":"cqx16ujk"}
+{"time":"2025-10-25T15:50:44.128071709-07:00","level":"INFO","msg":"sender: started","stream_id":"cqx16ujk"}
+{"time":"2025-10-25T15:50:46.315554705-07:00","level":"INFO","msg":"stream: closing","id":"cqx16ujk"}
+{"time":"2025-10-25T15:50:56.11539851-07:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-10-25T15:50:56.11546331-07:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_2\")","namespace":""}
+{"time":"2025-10-25T15:50:56.120910011-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_2/events.out.tfevents.1761432646.James-Desktop.217470.0","runPath":"runs/pazaak-rl/PPO_2/events.out.tfevents.1761432646.James-Desktop.217470.0"}
+{"time":"2025-10-25T15:50:56.469417253-07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T15:50:56.594494368-07:00","level":"INFO","msg":"handler: closed","stream_id":"cqx16ujk"}
+{"time":"2025-10-25T15:50:56.594578268-07:00","level":"INFO","msg":"sender: closed","stream_id":"cqx16ujk"}
+{"time":"2025-10-25T15:50:56.594588168-07:00","level":"INFO","msg":"stream: closed","id":"cqx16ujk"}

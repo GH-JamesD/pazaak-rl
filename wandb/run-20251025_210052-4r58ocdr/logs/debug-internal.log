@@ -1,0 +1,31 @@
+{"time":"2025-10-25T21:00:53.123374132-07:00","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T21:00:53.380893432-07:00","level":"INFO","msg":"stream: created new stream","id":"4r58ocdr"}
+{"time":"2025-10-25T21:00:53.380945732-07:00","level":"INFO","msg":"handler: started","stream_id":"4r58ocdr"}
+{"time":"2025-10-25T21:00:53.381323932-07:00","level":"INFO","msg":"stream: started","id":"4r58ocdr"}
+{"time":"2025-10-25T21:00:53.381414332-07:00","level":"INFO","msg":"writer: started","stream_id":"4r58ocdr"}
+{"time":"2025-10-25T21:00:53.381432132-07:00","level":"INFO","msg":"sender: started","stream_id":"4r58ocdr"}
+{"time":"2025-10-25T21:01:05.123435721-07:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-10-25T21:01:05.126781521-07:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_21\")","namespace":""}
+{"time":"2025-10-25T21:01:05.132590821-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_21/events.out.tfevents.1761451255.James-Desktop.458254.0","runPath":"runs/pazaak-rl/PPO_21/events.out.tfevents.1761451255.James-Desktop.458254.0"}
+{"time":"2025-10-25T21:01:25.141223372-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":1449}
+{"time":"2025-10-25T21:01:25.141405172-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T21:01:40.142897127-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":2126}
+{"time":"2025-10-25T21:01:40.143080227-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T21:01:55.146989399-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":2863}
+{"time":"2025-10-25T21:01:55.147226899-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T21:02:15.15146137-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":3684}
+{"time":"2025-10-25T21:02:15.15166987-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2025-10-25T21:02:30.153587119-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":4471}
+{"time":"2025-10-25T21:02:30.153756919-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T21:03:10.161804184-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":6462}
+{"time":"2025-10-25T21:03:10.161931884-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2025-10-25T21:03:35.176175773-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":7418}
+{"time":"2025-10-25T21:03:35.176353873-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T21:03:50.178823565-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":8095}
+{"time":"2025-10-25T21:03:50.178979565-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T21:04:05.182250044-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":8793}
+{"time":"2025-10-25T21:04:05.182758744-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2025-10-25T21:04:35.185658726-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":10302}
+{"time":"2025-10-25T21:04:35.185886926-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T21:11:31.224516759-07:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jdeloyeberkeley/pazaak-rl/4r58ocdr/file_stream\": write tcp 172.20.189.57:54634->35.186.228.49:443: write: broken pipe"}
+{"time":"2025-10-25T21:16:00.155342572-07:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jdeloyeberkeley/pazaak-rl/4r58ocdr/file_stream\": dial tcp: lookup api.wandb.ai on 10.255.255.254:53: dial udp 10.255.255.254:53: i/o timeout"}

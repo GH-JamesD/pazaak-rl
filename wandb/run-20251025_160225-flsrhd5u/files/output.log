@@ -1,0 +1,24 @@
+Creating environment...
+Initializing MaskablePPO agent...
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+
+Starting training for 500,000 timesteps...
+Learning rate: 0.0003
+Gamma: 0.99
+Entropy coefficient: 0.01
+--------------------------------------------------
+
+Logging to ./runs/pazaak-rl/PPO_5
+[2K---------------------------------━━━━━[0m [32m2,036/500,000[0m [ [33m0:00:14[0m < [36m0:54:52[0m , [31m151 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 7.7      |
+|    ep_rew_mean     | 0.004    |
+| time/              |          |
+|    fps             | 143      |
+|    iterations      | 1        |
+|    time_elapsed    | 14       |
+|    total_timesteps | 2048     |
+---------------------------------
+[2K[35m   0%[0m [38;5;237m━━━━━━━━━━━━[0m [32m2,036/500,000[0m [ [33m0:00:25[0m < [36m0:54:52[0m , [31m151 it/s[0m ]

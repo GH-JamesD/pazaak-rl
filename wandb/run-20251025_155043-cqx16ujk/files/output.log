@@ -1,0 +1,77 @@
+Creating environment...
+Initializing MaskablePPO agent...
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+
+Starting training for 500,000 timesteps...
+Learning rate: 0.0003
+Gamma: 0.99
+Entropy coefficient: 0.01
+--------------------------------------------------
+
+Logging to ./runs/pazaak-rl/PPO_2
+[2KTraceback (most recent call last):━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 377, in <module> [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+    model = train_agent(
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 286, in 000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+train_agent
+    model.learn(
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_c
+ontrib/ppo_mask/ppo_mask.py", line 454, in learn
+    continue_training = self.collect_rollouts(self.env, callback,
+self.rollout_buffer, self.n_steps, use_masking)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_c
+ontrib/ppo_mask/ppo_mask.py", line 230, in collect_rollouts
+    actions, values, log_probs = self.policy(obs_tensor,
+action_masks=action_masks)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/torch
+/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/torch
+/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_c
+ontrib/common/maskable/policies.py", line 128, in forward
+    features = self.extract_features(obs)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_c
+ontrib/common/maskable/policies.py", line 156, in
+extract_features
+    return super().extract_features(obs, features_extractor or
+self.features_extractor)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/stabl
+e_baselines3/common/policies.py", line 131, in extract_features
+    return features_extractor(preprocessed_obs)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/torch
+/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/torch
+/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/stabl
+e_baselines3/common/torch_layers.py", line 46, in forward
+    return self.flatten(observations)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/torch
+/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/torch
+/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/torch
+/nn/modules/flatten.py", line 56, in forward
+    return input.flatten(self.start_dim, self.end_dim)
+[2KAttributeError: 'dict' object has no attribute 'flatten'00 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[35m   0%[0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]

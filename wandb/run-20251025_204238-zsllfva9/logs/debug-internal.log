@@ -1,0 +1,29 @@
+{"time":"2025-10-25T20:42:38.484962922-07:00","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T20:42:38.937292821-07:00","level":"INFO","msg":"stream: created new stream","id":"zsllfva9"}
+{"time":"2025-10-25T20:42:38.937453121-07:00","level":"INFO","msg":"handler: started","stream_id":"zsllfva9"}
+{"time":"2025-10-25T20:42:38.937509321-07:00","level":"INFO","msg":"stream: started","id":"zsllfva9"}
+{"time":"2025-10-25T20:42:38.937563121-07:00","level":"INFO","msg":"writer: started","stream_id":"zsllfva9"}
+{"time":"2025-10-25T20:42:38.937577321-07:00","level":"INFO","msg":"sender: started","stream_id":"zsllfva9"}
+{"time":"2025-10-25T20:42:50.727040216-07:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-10-25T20:42:50.727109116-07:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_18\")","namespace":""}
+{"time":"2025-10-25T20:42:50.727450416-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_18/events.out.tfevents.1761450160.James-Desktop.435924.0","runPath":"runs/pazaak-rl/PPO_18/events.out.tfevents.1761450160.James-Desktop.435924.0"}
+{"time":"2025-10-25T20:42:50.733477216-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":1317}
+{"time":"2025-10-25T20:42:50.733824916-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":48}
+{"time":"2025-10-25T20:42:55.735369219-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":1852}
+{"time":"2025-10-25T20:42:55.735754519-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2025-10-25T20:43:05.737462449-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":3115}
+{"time":"2025-10-25T20:43:05.737612249-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T20:43:10.738707181-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":3611}
+{"time":"2025-10-25T20:43:10.739228581-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":39}
+{"time":"2025-10-25T20:43:15.739873202-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":4126}
+{"time":"2025-10-25T20:43:15.740168402-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2025-10-25T20:43:25.741679775-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":5213}
+{"time":"2025-10-25T20:43:25.741801275-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T20:43:35.743610402-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":6339}
+{"time":"2025-10-25T20:43:35.744159702-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":39}
+{"time":"2025-10-25T20:43:38.232456121-07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.0015632}],"total_operations":1}}
+{"time":"2025-10-25T20:43:38.702646725-07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T20:43:38.868440626-07:00","level":"INFO","msg":"stream: closing","id":"zsllfva9"}
+{"time":"2025-10-25T20:43:38.868474126-07:00","level":"INFO","msg":"handler: closed","stream_id":"zsllfva9"}
+{"time":"2025-10-25T20:43:38.868554026-07:00","level":"INFO","msg":"sender: closed","stream_id":"zsllfva9"}
+{"time":"2025-10-25T20:43:38.868572326-07:00","level":"INFO","msg":"stream: closed","id":"zsllfva9"}

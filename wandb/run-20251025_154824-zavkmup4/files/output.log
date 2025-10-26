@@ -1,0 +1,32 @@
+Creating environment...
+Initializing MaskablePPO agent...
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+
+Starting training for 500,000 timesteps...
+Learning rate: 0.0003
+Gamma: 0.99
+Entropy coefficient: 0.01
+--------------------------------------------------
+
+Logging to ./runs/pazaak-rl/PPO_1
+[2KTraceback (most recent call last):━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 357, in <module> [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+    model = train_agent(
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 267, in 000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+train_agent
+    model.learn(
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_c
+ontrib/ppo_mask/ppo_mask.py", line 454, in learn
+    continue_training = self.collect_rollouts(self.env, callback,
+self.rollout_buffer, self.n_steps, use_masking)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_c
+ontrib/ppo_mask/ppo_mask.py", line 217, in collect_rollouts
+    raise ValueError("Environment does not support action
+masking. Consider using ActionMasker wrapper")
+[2KValueError: Environment does not support action masking. Consider [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+using ActionMasker wrapper
+[35m   0%[0m [38;5;237m━━━━━━━━━━━━━━━━━[0m [32m0/500,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]

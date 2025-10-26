@@ -1,0 +1,15 @@
+{"time":"2025-10-25T23:02:17.729802004-07:00","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T23:02:18.019184003-07:00","level":"INFO","msg":"stream: created new stream","id":"lsttwr4d"}
+{"time":"2025-10-25T23:02:18.019301003-07:00","level":"INFO","msg":"handler: started","stream_id":"lsttwr4d"}
+{"time":"2025-10-25T23:02:18.019452503-07:00","level":"INFO","msg":"stream: started","id":"lsttwr4d"}
+{"time":"2025-10-25T23:02:18.019530503-07:00","level":"INFO","msg":"writer: started","stream_id":"lsttwr4d"}
+{"time":"2025-10-25T23:02:18.019548603-07:00","level":"INFO","msg":"sender: started","stream_id":"lsttwr4d"}
+{"time":"2025-10-25T23:02:29.183567089-07:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-10-25T23:02:29.183667889-07:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_28\")","namespace":""}
+{"time":"2025-10-25T23:02:29.184084489-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_28/events.out.tfevents.1761458539.James-Desktop.540120.0","runPath":"runs/pazaak-rl/PPO_28/events.out.tfevents.1761458539.James-Desktop.540120.0"}
+{"time":"2025-10-25T23:02:44.190863227-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":1279}
+{"time":"2025-10-25T23:02:44.191224727-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T23:03:24.205867364-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":3272}
+{"time":"2025-10-25T23:03:24.206102864-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-26T14:38:37.899680108-07:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jdeloyeberkeley/pazaak-rl/lsttwr4d/file_stream\": write tcp 172.20.189.57:50600->35.186.228.49:443: write: broken pipe"}
+{"time":"2025-10-26T14:40:24.649787231-07:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jdeloyeberkeley/pazaak-rl/lsttwr4d/file_stream\": write tcp 172.20.189.57:60434->35.186.228.49:443: write: broken pipe"}

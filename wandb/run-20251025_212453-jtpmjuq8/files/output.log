@@ -1,0 +1,146 @@
+Loading opponent: ./models/pazaak_heuristic_200000.zip
+Self-play: opponent updates every 20000 steps
+Loading pretrained model: ./models/pazaak_heuristic_200000.zip
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+
+Training for 50,000 steps...
+Learning rate: 5e-05
+Opponent: trained
+
+Logging to ./runs/pazaak-rl/PPO_24
+[2K[35m   0%[0m [38;5;237m━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K[OPPONENT DEBUG #0]37m━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  Observation keys: dict_keys(['my_hand_onehot', 'my_hand_mask', 0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+'player_0_round_score', 'player_1_round_score',
+'player_0_round_wins', 'player_1_round_wins',
+'player_0_cards_remaining', 'player_1_cards_remaining',
+'player_0_status', 'player_1_status', 'action_mask'])
+[2K  P0 score: 138;5;237m━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  P1 score: 108;5;237m━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  Legal actions: [ 0  1  2  3  4  5  7  9 10 11 12 13 14 15 16 17]m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K[35m   0%[0m [38;5;237m━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K[OPPONENT DEBUG #1]37m━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  Observation keys: dict_keys(['my_hand_onehot', 'my_hand_mask', 0 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+'player_0_round_score', 'player_1_round_score',
+'player_0_round_wins', 'player_1_round_wins',
+'player_0_cards_remaining', 'player_1_cards_remaining',
+'player_0_status', 'player_1_status', 'action_mask'])
+[2K  P0 score: 208;5;237m━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  P1 score: 238;5;237m━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  Legal actions: [ 0  1  2  3  4  5  7  9 10 11 12 13]1/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2Km   0%[0m [38;5;237m━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K[OPPONENT DEBUG #2]37m━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  Observation keys: dict_keys(['my_hand_onehot', 'my_hand_mask', 0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+'player_0_round_score', 'player_1_round_score',
+'player_0_round_wins', 'player_1_round_wins',
+'player_0_cards_remaining', 'player_1_cards_remaining',
+'player_0_status', 'player_1_status', 'action_mask'])
+[2K  P0 score: 938;5;237m━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  P1 score: 738;5;237m━━━━━━━━━━━━━━━━━━━━━━[0m [32m1/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  Legal actions: [ 0  1  2  3  4  5 10 11 12 13] [32m1/50,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K---------------------------------╸[0m[38;5;237m━━━━━━━━━━━━━━━[0m [32m2,037/50,000 [0m [ [33m0:00:11[0m < [36m0:04:26[0m , [31m180 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 17.5     |
+|    ep_rew_mean     | -0.183   |
+| time/              |          |
+|    fps             | 171      |
+|    iterations      | 1        |
+|    time_elapsed    | 11       |
+|    total_timesteps | 2048     |
+---------------------------------
+[2K-----------------------------------------8;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━[0m [32m4,089/50,000 [0m [ [33m0:00:30[0m < [36m0:05:39[0m , [31m136 it/s[0m ]
+| rollout/                |             |
+|    ep_len_mean          | 16          |
+|    ep_rew_mean          | 0.115       |
+| time/                   |             |
+|    fps                  | 133         |
+|    iterations           | 2           |
+|    time_elapsed         | 30          |
+|    total_timesteps      | 4096        |
+| train/                  |             |
+|    approx_kl            | 0.003902823 |
+|    clip_fraction        | 0.0455      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.265      |
+|    explained_variance   | 0.252       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.185       |
+|    n_updates            | 5890        |
+|    policy_gradient_loss | -0.0123     |
+|    value_loss           | 0.42        |
+-----------------------------------------
+[2K------------------------------------------;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━[0m [32m6,134/50,000 [0m [ [33m0:00:46[0m < [36m0:05:40[0m , [31m129 it/s[0m ]
+| rollout/                |              |
+|    ep_len_mean          | 16.2         |
+|    ep_rew_mean          | 0.006        |
+| time/                   |              |
+|    fps                  | 130          |
+|    iterations           | 3            |
+|    time_elapsed         | 46           |
+|    total_timesteps      | 6144         |
+| train/                  |              |
+|    approx_kl            | 0.0044900468 |
+|    clip_fraction        | 0.0468       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.305       |
+|    explained_variance   | 0.295        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.188        |
+|    n_updates            | 5900         |
+|    policy_gradient_loss | -0.0124      |
+|    value_loss           | 0.429        |
+------------------------------------------
+[2K-----------------------------------------38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━[0m [32m8,162/50,000 [0m [ [33m0:01:03[0m < [36m0:05:20[0m , [31m131 it/s[0m ]
+| rollout/                |             |
+|    ep_len_mean          | 16.3        |
+|    ep_rew_mean          | 0.06        |
+| time/                   |             |
+|    fps                  | 128         |
+|    iterations           | 4           |
+|    time_elapsed         | 63          |
+|    total_timesteps      | 8192        |
+| train/                  |             |
+|    approx_kl            | 0.006020489 |
+|    clip_fraction        | 0.0511      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.295      |
+|    explained_variance   | 0.295       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.177       |
+|    n_updates            | 5910        |
+|    policy_gradient_loss | -0.0135     |
+|    value_loss           | 0.441       |
+-----------------------------------------
+[2K[35m  20%[0m [38;2;249;38;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━[0m [32m9,999/50,000 [0m [ [33m0:01:22[0m < [36m0:05:24[0m , [31m124 it/s[0m ]s[0m ]
+[2K==================================================0m[38;5;237m━━━━━━━━━━━━[0m [32m9,999/50,000 [0m [ [33m0:01:22[0m < [36m0:05:24[0m , [31m124 it/s[0m ]
+[2KEvaluation at step 10,000114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━[0m [32m9,999/50,000 [0m [ [33m0:01:22[0m < [36m0:05:24[0m , [31m124 it/s[0m ]
+[2K  Agent Win Rate: 50.0%8;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━[0m [32m9,999/50,000 [0m [ [33m0:01:22[0m < [36m0:05:24[0m , [31m124 it/s[0m ]
+[2K  Opponent Win Rate: 50.0%14m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━[0m [32m9,999/50,000 [0m [ [33m0:01:22[0m < [36m0:05:24[0m , [31m124 it/s[0m ]
+[2K  Draws: 0.0%38;2;249;38;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━[0m [32m9,999/50,000 [0m [ [33m0:01:22[0m < [36m0:05:24[0m , [31m124 it/s[0m ]
+[2K  Mean Reward: -0.055;38;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━[0m [32m9,999/50,000 [0m [ [33m0:01:22[0m < [36m0:05:24[0m , [31m124 it/s[0m ]
+[2K  Mean Length: 16.149;38;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━[0m [32m9,999/50,000 [0m [ [33m0:01:22[0m < [36m0:05:24[0m , [31m124 it/s[0m ]
+[2K==================================================0m[38;5;237m━━━━━━━━━━━━[0m [32m9,999/50,000 [0m [ [33m0:01:22[0m < [36m0:05:24[0m , [31m124 it/s[0m ]
+[2Km  20%[0m [38;2;249;38;114m━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━[0m [32m9,999/50,000 [0m [ [33m0:01:22[0m < [36m0:05:24[0m , [31m124 it/s[0m ]
+[2K------------------------------------------38;5;237m╺[0m[38;5;237m━━━━━━━━━━━[0m [32m10,227/50,000 [0m [ [33m0:01:23[0m < [36m0:05:58[0m , [31m111 it/s[0m ]
+| rollout/                |              |
+|    ep_len_mean          | 17.2         |
+|    ep_rew_mean          | 0.007        |
+| time/                   |              |
+|    fps                  | 121          |
+|    iterations           | 5            |
+|    time_elapsed         | 83           |
+|    total_timesteps      | 10240        |
+| train/                  |              |
+|    approx_kl            | 0.0045264945 |
+|    clip_fraction        | 0.0343       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.286       |
+|    explained_variance   | 0.315        |
+|    learning_rate        | 0.0001       |
+|    loss                 | 0.168        |
+|    n_updates            | 5920         |
+|    policy_gradient_loss | -0.0127      |
+|    value_loss           | 0.425        |
+------------------------------------------
+[2K[35m  24%[0m [38;2;249;38;114m━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m12,091/50,000 [0m [ [33m0:01:39[0m < [36m0:05:31[0m , [31m115 it/s[0m ]

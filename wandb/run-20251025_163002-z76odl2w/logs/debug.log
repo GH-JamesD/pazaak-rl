@@ -1,0 +1,27 @@
+2025-10-25 16:30:02,418 INFO    MainThread:239784 [wandb_setup.py:_flush():81] Current SDK version is 0.22.2
+2025-10-25 16:30:02,418 INFO    MainThread:239784 [wandb_setup.py:_flush():81] Configure stats pid to 239784
+2025-10-25 16:30:02,418 INFO    MainThread:239784 [wandb_setup.py:_flush():81] Loading settings from /home/jdeloye/.config/wandb/settings
+2025-10-25 16:30:02,418 INFO    MainThread:239784 [wandb_setup.py:_flush():81] Loading settings from /home/jdeloye/pazaak-rl/wandb/settings
+2025-10-25 16:30:02,419 INFO    MainThread:239784 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-10-25 16:30:02,419 INFO    MainThread:239784 [wandb_init.py:setup_run_log_directory():705] Logging user logs to /home/jdeloye/pazaak-rl/wandb/run-20251025_163002-z76odl2w/logs/debug.log
+2025-10-25 16:30:02,419 INFO    MainThread:239784 [wandb_init.py:setup_run_log_directory():706] Logging internal logs to /home/jdeloye/pazaak-rl/wandb/run-20251025_163002-z76odl2w/logs/debug-internal.log
+2025-10-25 16:30:02,420 INFO    MainThread:239784 [wandb_init.py:init():832] calling init triggers
+2025-10-25 16:30:02,420 INFO    MainThread:239784 [wandb_init.py:init():837] wandb.init called with sweep_config: {}
+config: {'algorithm': 'MaskablePPO', 'total_timesteps': 500000, 'learning_rate': 0.0003, 'n_steps': 2048, 'batch_size': 64, 'gamma': 0.99, 'ent_coef': 0.01, 'device': 'cpu', '_wandb': {}}
+2025-10-25 16:30:02,420 INFO    MainThread:239784 [wandb_init.py:init():880] starting backend
+2025-10-25 16:30:02,626 INFO    MainThread:239784 [wandb_init.py:init():883] sending inform_init request
+2025-10-25 16:30:02,631 INFO    MainThread:239784 [wandb_init.py:init():891] backend started and connected
+2025-10-25 16:30:02,631 INFO    MainThread:239784 [wandb_init.py:init():961] updated telemetry
+2025-10-25 16:30:02,632 INFO    MainThread:239784 [wandb_init.py:init():985] communicating run to backend with 90.0 second timeout
+2025-10-25 16:30:03,096 INFO    MainThread:239784 [wandb_init.py:init():1036] starting run threads in backend
+2025-10-25 16:30:03,160 INFO    MainThread:239784 [wandb_run.py:_console_start():2509] atexit reg
+2025-10-25 16:30:03,160 INFO    MainThread:239784 [wandb_run.py:_redirect():2357] redirect: wrap_raw
+2025-10-25 16:30:03,160 INFO    MainThread:239784 [wandb_run.py:_redirect():2426] Wrapping output streams.
+2025-10-25 16:30:03,160 INFO    MainThread:239784 [wandb_run.py:_redirect():2449] Redirects installed.
+2025-10-25 16:30:03,163 INFO    MainThread:239784 [wandb_init.py:init():1076] run started, returning control to user process
+2025-10-25 16:30:03,944 INFO    MainThread:239784 [wandb_run.py:_tensorboard_callback():1601] tensorboard callback: ./runs/pazaak-rl/PPO_11, True
+2025-10-25 16:54:11,179 INFO    MainThread:239784 [wandb_run.py:_finish():2275] finishing run jdeloyeberkeley/pazaak-rl/z76odl2w
+2025-10-25 16:54:11,180 INFO    MainThread:239784 [wandb_run.py:_atexit_cleanup():2474] got exitcode: 0
+2025-10-25 16:54:11,180 INFO    MainThread:239784 [wandb_run.py:_restore():2456] restore
+2025-10-25 16:54:11,180 INFO    MainThread:239784 [wandb_run.py:_restore():2462] restore done
+2025-10-25 16:54:11,847 INFO    MainThread:239784 [wandb_run.py:_footer_sync_info():3872] logging synced files

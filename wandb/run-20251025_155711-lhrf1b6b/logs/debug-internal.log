@@ -1,0 +1,16 @@
+{"time":"2025-10-25T15:57:11.515338126-07:00","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T15:57:11.859404926-07:00","level":"INFO","msg":"stream: created new stream","id":"lhrf1b6b"}
+{"time":"2025-10-25T15:57:11.859549526-07:00","level":"INFO","msg":"stream: started","id":"lhrf1b6b"}
+{"time":"2025-10-25T15:57:11.859552226-07:00","level":"INFO","msg":"handler: started","stream_id":"lhrf1b6b"}
+{"time":"2025-10-25T15:57:11.859585926-07:00","level":"INFO","msg":"writer: started","stream_id":"lhrf1b6b"}
+{"time":"2025-10-25T15:57:11.859584026-07:00","level":"INFO","msg":"sender: started","stream_id":"lhrf1b6b"}
+{"time":"2025-10-25T15:57:24.063386129-07:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-10-25T15:57:24.071485429-07:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_4\")","namespace":""}
+{"time":"2025-10-25T15:57:24.096648729-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_4/events.out.tfevents.1761433034.James-Desktop.221194.0","runPath":"runs/pazaak-rl/PPO_4/events.out.tfevents.1761433034.James-Desktop.221194.0"}
+{"time":"2025-10-25T15:59:18.614469624-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":3951}
+{"time":"2025-10-25T15:59:18.614540724-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-10-25T15:59:33.393659789-07:00","level":"INFO","msg":"stream: closing","id":"lhrf1b6b"}
+{"time":"2025-10-25T15:59:33.939415191-07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T15:59:34.099774792-07:00","level":"INFO","msg":"handler: closed","stream_id":"lhrf1b6b"}
+{"time":"2025-10-25T15:59:34.100043092-07:00","level":"INFO","msg":"sender: closed","stream_id":"lhrf1b6b"}
+{"time":"2025-10-25T15:59:34.100063792-07:00","level":"INFO","msg":"stream: closed","id":"lhrf1b6b"}

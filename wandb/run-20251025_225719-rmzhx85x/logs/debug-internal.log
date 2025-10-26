@@ -1,0 +1,21 @@
+{"time":"2025-10-25T22:57:19.835399382-07:00","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T22:57:20.114837482-07:00","level":"INFO","msg":"stream: created new stream","id":"rmzhx85x"}
+{"time":"2025-10-25T22:57:20.114953382-07:00","level":"INFO","msg":"stream: started","id":"rmzhx85x"}
+{"time":"2025-10-25T22:57:20.115034582-07:00","level":"INFO","msg":"handler: started","stream_id":"rmzhx85x"}
+{"time":"2025-10-25T22:57:20.115067382-07:00","level":"INFO","msg":"writer: started","stream_id":"rmzhx85x"}
+{"time":"2025-10-25T22:57:20.115080982-07:00","level":"INFO","msg":"sender: started","stream_id":"rmzhx85x"}
+{"time":"2025-10-25T22:57:31.373689248-07:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-10-25T22:57:31.373772748-07:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_27\")","namespace":""}
+{"time":"2025-10-25T22:57:31.374252948-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_27/events.out.tfevents.1761458241.James-Desktop.535467.0","runPath":"runs/pazaak-rl/PPO_27/events.out.tfevents.1761458241.James-Desktop.535467.0"}
+{"time":"2025-10-25T22:58:11.380451629-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":2554}
+{"time":"2025-10-25T22:58:11.380899629-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T22:58:26.382952206-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":3248}
+{"time":"2025-10-25T22:58:26.383189406-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T22:59:26.39313638-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":6051}
+{"time":"2025-10-25T22:59:26.39343608-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T23:00:11.400659466-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":8124}
+{"time":"2025-10-25T23:00:11.400799566-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T23:00:41.405639339-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":9426}
+{"time":"2025-10-25T23:00:41.405833539-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-10-26T14:38:37.899876414-07:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jdeloyeberkeley/pazaak-rl/rmzhx85x/file_stream\": write tcp 172.20.189.57:50606->35.186.228.49:443: write: broken pipe"}
+{"time":"2025-10-26T14:39:39.692425717-07:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jdeloyeberkeley/pazaak-rl/rmzhx85x/file_stream\": write tcp 172.20.189.57:56022->35.186.228.49:443: write: broken pipe"}

@@ -1,0 +1,49 @@
+Loading opponent: ./models/pazaak_trained_300000.zip
+Self-play: opponent updates every 20000 steps
+Loading pretrained model: ./models/pazaak_trained_300000.zip
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+
+Training for 1,000,000 steps...
+Learning rate: 5e-05
+Opponent: trained
+
+Logging to ./runs/pazaak-rl/PPO_26
+[2KTraceback (most recent call last):━━━━━━━━━━━[0m [32m0/1,000,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 548, in <module>[0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+    train_agent(
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 476, in train_agentm [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+    model.learn(total_timesteps=total_timesteps, callback=callback,
+progress_bar=True)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━━━[0m [32m0/1,000,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_contr
+ib/ppo_mask/ppo_mask.py", line 454, in learn
+    continue_training = self.collect_rollouts(self.env, callback,
+self.rollout_buffer, self.n_steps, use_masking)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━━━[0m [32m0/1,000,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_contr
+ib/ppo_mask/ppo_mask.py", line 228, in collect_rollouts
+    action_masks = get_action_masks(env)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━━━[0m [32m0/1,000,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_contr
+ib/common/maskable/utils.py", line 17, in get_action_masks
+    return np.stack(env.env_method(EXPECTED_METHOD_NAME))
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━━━[0m [32m0/1,000,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/stable_ba
+selines3/common/vec_env/dummy_vec_env.py", line 130, in env_method
+    return [env_i.get_wrapper_attr(method_name)(*method_args,
+**method_kwargs) for env_i in target_envs]
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━━━[0m [32m0/1,000,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/stable_ba
+selines3/common/vec_env/dummy_vec_env.py", line 130, in <listcomp>
+    return [env_i.get_wrapper_attr(method_name)(*method_args,
+**method_kwargs) for env_i in target_envs]
+[2K  File [0m [38;5;237m━━━━━━━━━━━━━━━━━━━[0m [32m0/1,000,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_contr
+ib/common/wrappers/action_masker.py", line 32, in action_masks
+    return self._action_mask_fn(self.env)
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 428, in <lambda>[0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+    env = ActionMasker(base_env, lambda env: env.action_masks())
+[2KAttributeError: 'RewardShapingWrapper' object has no attribute [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]
+'action_masks'
+[35m   0%[0m [38;5;237m━━━━━━━━━━━━━━━━━━━[0m [32m0/1,000,000 [0m [ [33m0:00:00[0m < [36m-:--:--[0m , [31m? it/s[0m ]

@@ -1,0 +1,11 @@
+{"time":"2025-10-25T16:02:25.82678059-07:00","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T16:02:26.305923589-07:00","level":"INFO","msg":"stream: created new stream","id":"flsrhd5u"}
+{"time":"2025-10-25T16:02:26.306040089-07:00","level":"INFO","msg":"stream: started","id":"flsrhd5u"}
+{"time":"2025-10-25T16:02:26.306034189-07:00","level":"INFO","msg":"handler: started","stream_id":"flsrhd5u"}
+{"time":"2025-10-25T16:02:26.306066989-07:00","level":"INFO","msg":"writer: started","stream_id":"flsrhd5u"}
+{"time":"2025-10-25T16:02:26.306077789-07:00","level":"INFO","msg":"sender: started","stream_id":"flsrhd5u"}
+{"time":"2025-10-25T16:02:38.450112577-07:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-10-25T16:02:38.457502377-07:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_5\")","namespace":""}
+{"time":"2025-10-25T16:02:38.477561277-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_5/events.out.tfevents.1761433348.James-Desktop.224740.0","runPath":"runs/pazaak-rl/PPO_5/events.out.tfevents.1761433348.James-Desktop.224740.0"}
+{"time":"2025-10-25T16:07:45.990402611-07:00","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/files/tream-team/pazaak-rl/flsrhd5u/file_stream"}
+{"time":"2025-10-25T16:07:45.994470511-07:00","level":"ERROR+4","msg":"filestream: fatal error: filestream: failed to upload: 404 Not Found path=files/tream-team/pazaak-rl/flsrhd5u/file_stream: {\"error\":\"project tream-team/pazaak-rl not found while streaming file\"}"}

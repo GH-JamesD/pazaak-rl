@@ -1,0 +1,17 @@
+{"time":"2025-10-25T21:24:53.24603307-07:00","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T21:24:53.54050757-07:00","level":"INFO","msg":"stream: created new stream","id":"jtpmjuq8"}
+{"time":"2025-10-25T21:24:53.54059917-07:00","level":"INFO","msg":"stream: started","id":"jtpmjuq8"}
+{"time":"2025-10-25T21:24:53.54061887-07:00","level":"INFO","msg":"handler: started","stream_id":"jtpmjuq8"}
+{"time":"2025-10-25T21:24:53.54064307-07:00","level":"INFO","msg":"writer: started","stream_id":"jtpmjuq8"}
+{"time":"2025-10-25T21:24:53.54066737-07:00","level":"INFO","msg":"sender: started","stream_id":"jtpmjuq8"}
+{"time":"2025-10-25T21:25:04.84033661-07:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-10-25T21:25:04.84043651-07:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_24\")","namespace":""}
+{"time":"2025-10-25T21:25:04.84083831-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_24/events.out.tfevents.1761452694.James-Desktop.471589.0","runPath":"runs/pazaak-rl/PPO_24/events.out.tfevents.1761452694.James-Desktop.471589.0"}
+{"time":"2025-10-25T21:25:29.843731847-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":1228}
+{"time":"2025-10-25T21:25:29.843770747-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-10-25T21:25:59.850795075-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":2287}
+{"time":"2025-10-25T21:25:59.851037375-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-10-25T21:26:19.854493367-07:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":2891}
+{"time":"2025-10-25T21:26:19.854654567-07:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-10-26T14:37:31.493272793-07:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jdeloyeberkeley/pazaak-rl/jtpmjuq8/file_stream\": EOF"}
+{"time":"2025-10-26T14:40:24.086312699-07:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jdeloyeberkeley/pazaak-rl/jtpmjuq8/file_stream\": EOF"}

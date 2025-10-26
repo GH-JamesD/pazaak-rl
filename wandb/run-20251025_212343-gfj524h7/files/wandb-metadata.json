@@ -1,0 +1,49 @@
+{
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.12",
+  "startedAt": "2025-10-26T04:23:43.645684Z",
+  "args": [
+    "--pretrained",
+    "./models/pazaak_heuristic_200000.zip",
+    "--opponent",
+    "trained",
+    "--opponent-model",
+    "./models/pazaak_heuristic_200000.zip",
+    "--timesteps",
+    "50000",
+    "--lr",
+    "5e-5",
+    "--device",
+    "cpu"
+  ],
+  "program": "/home/jdeloye/pazaak-rl/main.py",
+  "codePath": "main.py",
+  "codePathLocal": "main.py",
+  "email": "jdeloye@berkeley.edu",
+  "root": "/home/jdeloye/pazaak-rl",
+  "host": "James-Desktop",
+  "executable": "/home/jdeloye/pazaak-rl/.venv/bin/python3",
+  "cpu_count": 8,
+  "cpu_count_logical": 8,
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "1081101176832",
+      "used": "91561889792"
+    }
+  },
+  "memory": {
+    "total": "8281882624"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 3070",
+      "memoryTotal": "8589934592",
+      "architecture": "Ampere",
+      "uuid": "GPU-32120962-9669-a805-8dc8-0d42699feaac"
+    }
+  ],
+  "cudaVersion": "12.8",
+  "writerId": "xdr75qj4ppi9q5faae2vzab4firyzmaa"
+}

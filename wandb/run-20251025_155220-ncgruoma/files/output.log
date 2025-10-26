@@ -1,0 +1,128 @@
+Creating environment...
+Initializing MaskablePPO agent...
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+
+Starting training for 500,000 timesteps...
+Learning rate: 0.0003
+Gamma: 0.99
+Entropy coefficient: 0.01
+--------------------------------------------------
+
+Logging to ./runs/pazaak-rl/PPO_3
+[2K---------------------------------━━━━━[0m [32m2,025/500,000[0m [ [33m0:00:18[0m < [36m0:59:57[0m , [31m138 it/s[0m ]
+| rollout/           |          |
+|    ep_len_mean     | 8.35     |
+|    ep_rew_mean     | -0.042   |
+| time/              |          |
+|    fps             | 109      |
+|    iterations      | 1        |
+|    time_elapsed    | 18       |
+|    total_timesteps | 2048     |
+---------------------------------
+[2K----------------------------------------0m [32m4,073/500,000[0m [ [33m0:00:38[0m < [36m1:16:13[0m , [31m108 it/s[0m ]
+| rollout/                |            |
+|    ep_len_mean          | 8.66       |
+|    ep_rew_mean          | -0.017     |
+| time/                   |            |
+|    fps                  | 105        |
+|    iterations           | 2          |
+|    time_elapsed         | 38         |
+|    total_timesteps      | 4096       |
+| train/                  |            |
+|    approx_kl            | 0.01119457 |
+|    clip_fraction        | 0.111      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -1.52      |
+|    explained_variance   | -0.158     |
+|    learning_rate        | 0.0003     |
+|    loss                 | 0.226      |
+|    n_updates            | 10         |
+|    policy_gradient_loss | -0.0216    |
+|    value_loss           | 0.637      |
+----------------------------------------
+[2K-----------------------------------------m [32m6,130/500,000[0m [ [33m0:00:57[0m < [36m1:08:29[0m , [31m120 it/s[0m ]
+| rollout/                |             |
+|    ep_len_mean          | 8.17        |
+|    ep_rew_mean          | 0.19        |
+| time/                   |             |
+|    fps                  | 106         |
+|    iterations           | 3           |
+|    time_elapsed         | 57          |
+|    total_timesteps      | 6144        |
+| train/                  |             |
+|    approx_kl            | 0.013256753 |
+|    clip_fraction        | 0.163       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.51       |
+|    explained_variance   | 0.151       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.235       |
+|    n_updates            | 20          |
+|    policy_gradient_loss | -0.0309     |
+|    value_loss           | 0.58        |
+-----------------------------------------
+[2K-----------------------------------------m [32m8,185/500,000[0m [ [33m0:01:13[0m < [36m1:00:43[0m , [31m135 it/s[0m ]
+| rollout/                |             |
+|    ep_len_mean          | 8.94        |
+|    ep_rew_mean          | 0.238       |
+| time/                   |             |
+|    fps                  | 111         |
+|    iterations           | 4           |
+|    time_elapsed         | 73          |
+|    total_timesteps      | 8192        |
+| train/                  |             |
+|    approx_kl            | 0.012791771 |
+|    clip_fraction        | 0.163       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.45       |
+|    explained_variance   | 0.179       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.199       |
+|    n_updates            | 30          |
+|    policy_gradient_loss | -0.0305     |
+|    value_loss           | 0.524       |
+-----------------------------------------
+[2KTraceback (most recent call last):━━━━[0m [32m9,981/500,000[0m [ [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 416, in <module> [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+    model = train_agent(
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 325, in 00[0m [ [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+train_agent
+    model.learn(
+[2K  File [0m [38;5;237m━━━━━━━━━━━━[0m [32m9,981/500,000[0m [ [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_c
+ontrib/ppo_mask/ppo_mask.py", line 454, in learn
+    continue_training = self.collect_rollouts(self.env, callback,
+self.rollout_buffer, self.n_steps, use_masking)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━[0m [32m9,981/500,000[0m [ [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/sb3_c
+ontrib/ppo_mask/ppo_mask.py", line 239, in collect_rollouts
+    if not callback.on_step():
+[2K  File [0m [38;5;237m━━━━━━━━━━━━[0m [32m9,981/500,000[0m [ [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/stabl
+e_baselines3/common/callbacks.py", line 114, in on_step
+    return self._on_step()
+[2K  File [0m [38;5;237m━━━━━━━━━━━━[0m [32m9,981/500,000[0m [ [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/stabl
+e_baselines3/common/callbacks.py", line 223, in _on_step
+    continue_training = callback.on_step() and continue_training
+[2K  File [0m [38;5;237m━━━━━━━━━━━━[0m [32m9,981/500,000[0m [ [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/stabl
+e_baselines3/common/callbacks.py", line 114, in on_step
+    return self._on_step()
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 185, in _on_step [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+    self._evaluate()
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 207, in _evaluate[33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+    obs, reward, terminated, truncated, _ = eval_env.step(action)
+[2K  File [0m [38;5;237m━━━━━━━━━━━━[0m [32m9,981/500,000[0m [ [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+"/home/jdeloye/pazaak-rl/.venv/lib/python3.10/site-packages/gymna
+sium/core.py", line 327, in step
+    return self.env.step(action)
+[2K  File "/home/jdeloye/pazaak-rl/main.py", line 103, in step0m [ [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+    self.env.step(action)
+[2K  File "/home/jdeloye/pazaak-rl/pazaak_env.py", line 211, in step[33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+    self.agent_selection = self._agent_selector.next()
+[2KAttributeError: 'raw_env' object has no attribute 500,000[0m [ [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]
+'_agent_selector'
+[35m   2%[0m [38;5;237m━━━━━━━━━━━━[0m [32m9,981/500,000[0m [ [33m0:01:30[0m < [36m1:02:02[0m , [31m132 it/s[0m ]

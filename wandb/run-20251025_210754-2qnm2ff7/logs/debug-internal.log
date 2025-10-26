@@ -1,0 +1,10 @@
+{"time":"2025-10-25T21:07:54.620320181-07:00","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T21:07:55.10422018-07:00","level":"INFO","msg":"stream: created new stream","id":"2qnm2ff7"}
+{"time":"2025-10-25T21:07:55.10435478-07:00","level":"INFO","msg":"stream: started","id":"2qnm2ff7"}
+{"time":"2025-10-25T21:07:55.10445618-07:00","level":"INFO","msg":"handler: started","stream_id":"2qnm2ff7"}
+{"time":"2025-10-25T21:07:55.10522538-07:00","level":"INFO","msg":"writer: started","stream_id":"2qnm2ff7"}
+{"time":"2025-10-25T21:07:55.10526098-07:00","level":"INFO","msg":"sender: started","stream_id":"2qnm2ff7"}
+{"time":"2025-10-25T21:09:28.743914398-07:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-10-25T21:09:29.158597702-07:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_22\")","namespace":""}
+{"time":"2025-10-25T21:09:30.738978117-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/jdeloye/pazaak-rl/runs/pazaak-rl/PPO_22/events.out.tfevents.1761451705.James-Desktop.465217.0","runPath":"runs/pazaak-rl/PPO_22/events.out.tfevents.1761451705.James-Desktop.465217.0"}
+{"time":"2025-10-25T21:16:00.155423572-07:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/jdeloyeberkeley/pazaak-rl/2qnm2ff7/file_stream\": dial tcp: lookup api.wandb.ai on 10.255.255.254:53: dial udp 10.255.255.254:53: i/o timeout"}
